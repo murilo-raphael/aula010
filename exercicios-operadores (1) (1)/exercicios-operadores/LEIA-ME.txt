@@ -1,0 +1,16 @@
+EXERCÍCIOS DE OPERADORES - JAVASCRIPT
+
+Esta pasta contém os arquivos ex01.js até ex13.js.
+
+COMO EXECUTAR:
+1. Instale o Node.js, caso ainda não esteja instalado.
+2. Abra esta pasta no VS Code.
+3. Abra o terminal do VS Code.
+4. Execute um exercício por vez, por exemplo:
+   node ex01.js
+
+Para executar os outros, troque ex01.js pelo arquivo desejado.
+
+IMPORTANTE:
+A lista pede alguns testes alterando os valores das variáveis.
+Esses testes estão indicados em comentários dentro dos arquivos.
